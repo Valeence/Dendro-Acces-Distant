@@ -27,7 +27,7 @@ const stop=()=>{connected=false;opened.forEach(handler=>handler?.(null));opened.
 let n=0;
 const opened=new Map<number,((data:string|null)=>void)|null>();
 const ready=new Set<number>();
-const home='/Users/alex';
+const home='/Volumes/Demo';
 const names=['Applications','Bureau','Documents','Images','Musique','Projets','Téléchargements','Vidéos','.config','Notes.txt','Rapport.pdf'];
 const files:Item[]=names.map((name,i)=>({name,kind:i<9?'folder':'file',size:i<9?null:i===9?1420:397312,modified:1798351200-40770*i}));
 const encode=(value:string)=>btoa(Array.from(new TextEncoder().encode(value),x=>String.fromCharCode(x)).join(''));
