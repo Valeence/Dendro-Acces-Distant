@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "id": "remote",
+  "repository": "Valeence/Dendro-Acces-Distant",
+  "version": "1.0.0",
+  "engine": "webview",
+  "fr": {
+    "title": "Accès distant",
+    "tag": "SSH local ou WireGuard",
+    "body": "Ouvre le terminal de ton Mac, transfère des fichiers et suis ses performances en SSH local ou via WireGuard."
+  },
+  "en": {
+    "title": "Remote access",
+    "tag": "Local SSH or WireGuard",
+    "body": "Open a terminal on your Mac, transfer files and monitor performance over local SSH or WireGuard."
+  },
+  "tray": [
+    "remote"
+  ]
+}
